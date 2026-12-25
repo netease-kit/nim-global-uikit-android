@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conv_preview_image">[صورة]</string>
+    <string name="conv_preview_location">[الموقع الجغرافي]</string>
+    <string name="conv_preview_location_named">[الموقع الجغرافي] %1$s</string>
+    <string name="conv_preview_voice">[رسالة صوتية]</string>
+    <string name="conv_preview_video">[فيديو]</string>
+    <string name="conv_preview_file">[ملف]</string>
+    <string name="conv_preview_file_unnamed">[ملف]</string>
+    <string name="conv_preview_call_audio">[مكالمة صوتية]</string>
+    <string name="conv_preview_call_video">[مكالمة فيديو]</string>
+    <string name="conv_preview_call_missed">[مفقود]</string>
+    <string name="conv_preview_revoked_self">تم سحب الرسالة</string>
+    <string name="conv_preview_revoked_other">تم سحب الرسالة</string>
+    <string name="conv_preview_unknown">[رسالة غير معروفة]</string>
+    <string name="conv_preview_empty"></string>
+    <string name="conv_preview_notification">[إشعار]</string>
+    <string name="conv_preview_tip">[تذكير]</string>
+    <string name="conv_preview_with_sender">%1$s: %2$s</string>
+    <string name="conv_time_yesterday">أمس</string>
+    <string name="conv_time_weekday">%1$s</string>
+    <string name="conv_loading">جارٍ التحميل</string>
+    <string name="conv_empty_title">لا توجد محادثات</string>
+    <string name="conv_empty_hint">ابدأ محادثة جديدة</string>
+    <string name="conv_error_title">فشل التحميل</string>
+    <string name="conv_error_hint">يرجى التحقق من الشبكة والمحاولة مرة أخرى</string>
+    <string name="conv_error_retry">إعادة المحاولة</string>
+    <string name="conv_load_more_failed">فشل تحميل المزيد</string>
+    <string name="conv_action_pin">تثبيت</string>
+    <string name="conv_action_unpin">إلغاء التثبيت</string>
+    <string name="conv_action_mark_read">تحديد كمقروء</string>
+    <string name="conv_action_delete">حذف</string>
+    <string name="conv_action_mute">كتم</string>
+    <string name="conv_action_unmute">إلغاء الكتم</string>
+    <string name="conv_delete_title">حذف المحادثة</string>
+    <string name="conv_delete_confirmation">هل تريد بالتأكيد حذف المحادثة مع %1$s؟</string>
+    <string name="conv_delete_confirm_title">حذف المحادثة</string>
+    <string name="conv_delete_confirm_message">هل تريد حذف المحادثة مع "%1$s"؟ لا يمكن التراجع عن هذا الإجراء.</string>
+    <string name="conv_mention_tip">[تمت الإشارة إليك]</string>
+    <string name="conv_operation_failed">فشلت العملية. تحقق من اتصالك بالشبكة وحاول مرة أخرى.</string>
+</resources>

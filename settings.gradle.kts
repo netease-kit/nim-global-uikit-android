@@ -1,0 +1,45 @@
+/*
+ * Copyright (c) 2022 NetEase, Inc. All rights reserved.
+ * Use of this source code is governed by a MIT license that can be
+ * found in the LICENSE file.
+ */
+
+pluginManagement {
+    repositories {
+        maven {
+            setUrl("https://yunxin-maven-repo.netease.im/repository/maven-public/")
+        }
+        gradlePluginPortal()
+        google()
+        mavenCentral()
+        maven {
+            setUrl("https://developer.huawei.com/repo/")
+        }
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
+    repositories {
+        maven {
+            setUrl("https://yunxin-maven-repo.netease.im/repository/maven-public/")
+        }
+        google()
+        mavenCentral()
+        maven {
+            setUrl("https://central.sonatype.com/repository/maven-snapshots/")
+        }
+        maven {
+            setUrl("https://oss.sonatype.org/content/repositories/snapshots/")
+        }
+        maven {
+            setUrl("https://developer.huawei.com/repo/")
+        }
+        maven {
+            setUrl("https://maven.faceunity.com/repository/maven-public/")
+        }
+    }
+}
+
+rootProject.name = "nim-uikit-oversea-android"
+include(":app", ":chatcore", ":ui-conversation", ":ui-contact", ":ui-chat")

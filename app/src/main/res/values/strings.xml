@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CommsEase</string>
+
+    <string name="tab_chat">Chat</string>
+    <string name="tab_contacts">Contacts</string>
+    <string name="tab_settings">Setting</string>
+
+    <string name="conv_search_hint">Search</string>
+    <string name="conv_new_chat">New chat</string>
+
+    <string name="contact_add">Add contact</string>
+    <string name="placeholder_contact">Contacts page coming in a later phase</string>
+
+    <string name="setting_account">Account &amp; Security</string>
+    <string name="setting_account_sub">Phone, email, password, 2FA</string>
+    <string name="setting_privacy">Privacy &amp; Safety</string>
+    <string name="setting_privacy_sub">Who can find me, block list</string>
+    <string name="setting_notification">Notifications</string>
+    <string name="setting_notification_sub">Message alerts, sounds, badge</string>
+    <string name="setting_chat_settings">Chat Settings</string>
+    <string name="setting_chat_settings_sub">Wallpaper, font, auto-download</string>
+    <string name="setting_appearance">Appearance</string>
+    <string name="setting_appearance_sub">Theme, dark mode</string>
+    <string name="setting_language">Language</string>
+    <string name="setting_help">Help &amp; Support</string>
+    <string name="setting_help_sub">FAQ, contact us</string>
+    <string name="setting_about">About commsease</string>
+    <string name="setting_about_sub">NIM SDK version %1$s</string>
+
+    <string name="action_back">Back</string>
+
+    <!--Note.-->
+    <string name="appearance_theme_group">Theme</string>
+    <string name="appearance_theme">Theme</string>
+    <string name="appearance_dark_mode">Dark mode</string>
+    <string name="appearance_hint_prefix">Choose one of the available </string>
+    <string name="appearance_hint_emphasis">skins</string>
+    <string name="appearance_hint_suffix">. Dark is included as a skin.</string>
+    <!-- Skin display name (shared between appearance page radio selection and settings page echo)-->
+    <string name="skin_default">Default</string>
+    <string name="skin_warm_sand">Warm Sand</string>
+    <string name="skin_dark">Dark</string>
+    <!-- visual languagelist -->
+    <string name="language_system">Follow system</string>
+    <!-- Settings page login status display-->
+    <string name="setting_profile_subtitle">@%1$s · View your profile</string>
+    <string name="setting_profile_no_nickname">Account %1$s · No nickname set</string>
+    <string name="setting_profile_login_hint">Not signed in</string>
+    <string name="setting_not_logged_in">Not signed in</string>
+    <string name="setting_logging_in">Signing in…</string>
+    <string name="setting_login_failed">Sign-in failed</string>
+    <string name="setting_login_failed_hint">Please check your network and try again</string>
+    <string name="conv_menu_add_friend">Add Friend</string>
+    <string name="conv_menu_advanced_group">New Group</string>
+    <string name="conv_menu_discussion_group">New Discussion</string>
+    <string name="conv_menu_join_team">Join Group</string>
+    <string name="conv_menu_not_ready">Coming soon</string>
+    <string name="profile_title">Profile</string>
+    <string name="profile_nickname">Nickname</string>
+    <string name="profile_account">Account</string>
+    <string name="profile_signature">Signature</string>
+    <string name="profile_mobile">Mobile</string>
+    <string name="profile_email">Email</string>
+    <string name="profile_not_set">Not set</string>
+    <string name="profile_not_bound">Not bound</string>
+    <string name="profile_readonly_hint">Profile is managed by the account system and cannot be edited here</string>
+    <string name="profile_edit_max_count">%1$d characters max</string>
+    <string name="profile_email_invalid">Please enter a valid email address</string>
+    <string name="profile_email_hint">Enter email address</string>
+    <string name="profile_mobile_hint">Enter mobile number</string>
+    <string name="profile_signature_hint">Enter signature</string>
+    <string name="profile_edit_failed">Update failed. Please try again</string>
+    <string name="profile_edit_saved">Saved</string>
+    <string name="profile_edit_done">Done</string>
+
+    <string name="welcome_logo_text">NIM</string>
+    <string name="welcome_title">CommsEase</string>
+    <string name="welcome_description">A secure and reliable messaging experience</string>
+    <string name="welcome_account_login">Account login</string>
+    <string name="welcome_brand">CommsEase</string>
+    <string name="login_pending">Signing in…</string>
+    <string name="login_failed">Sign-in failed. Check your account and token and try again.</string>
+    <string name="account_login_title">Account login</string>
+    <string name="account_login_description">Sign in with an IM account and token</string>
+    <string name="account_login_account_hint">Account</string>
+    <string name="account_login_token_hint">Token</string>
+    <string name="account_login_button">Sign in</string>
+    <string name="setting_logout">Sign out</string>
+    <string name="setting_logout_sub">Clear this account and return to the welcome page</string>
+    <string name="setting_logout_confirm_title">Sign out?</string>
+    <string name="setting_logout_confirm_message">You will be signed out of this account and returned to the welcome page.</string>
+    <string name="setting_logout_confirm">Sign out</string>
+    <string name="team_members_added">Members added</string>
+    <string name="team_members_add_failed">Unable to add members</string>
+</resources>

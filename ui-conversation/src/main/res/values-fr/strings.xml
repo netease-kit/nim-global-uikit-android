@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conv_preview_image">[Photo]</string>
+    <string name="conv_preview_location">[Localisation]</string>
+    <string name="conv_preview_location_named">[Localisation] %1$s</string>
+    <string name="conv_preview_voice">[Vocal]</string>
+    <string name="conv_preview_video">[Vidéo]</string>
+    <string name="conv_preview_file">[Fichier]</string>
+    <string name="conv_preview_file_unnamed">[Fichier]</string>
+    <string name="conv_preview_call_audio">[Appel audio]</string>
+    <string name="conv_preview_call_video">[Appel vidéo]</string>
+    <string name="conv_preview_call_missed">[Manqué]</string>
+    <string name="conv_preview_revoked_self">Message rappelé</string>
+    <string name="conv_preview_revoked_other">Message rappelé</string>
+    <string name="conv_preview_unknown">[Message inconnu]</string>
+    <string name="conv_preview_empty"></string>
+    <string name="conv_preview_notification">[Notification]</string>
+    <string name="conv_preview_tip">[Rappel]</string>
+    <string name="conv_preview_with_sender">%1$s : %2$s</string>
+    <string name="conv_time_yesterday">Hier</string>
+    <string name="conv_time_weekday">%1$s</string>
+    <string name="conv_loading">Chargement</string>
+    <string name="conv_empty_title">Aucune conversation</string>
+    <string name="conv_empty_hint">Commencez une nouvelle discussion</string>
+    <string name="conv_error_title">Échec du chargement</string>
+    <string name="conv_error_hint">Vérifiez votre réseau et réessayez</string>
+    <string name="conv_error_retry">Réessayer</string>
+    <string name="conv_load_more_failed">Échec du chargement</string>
+    <string name="conv_action_pin">Épingler</string>
+    <string name="conv_action_unpin">Désépingler</string>
+    <string name="conv_action_mark_read">Marquer comme lu</string>
+    <string name="conv_action_delete">Supprimer</string>
+    <string name="conv_action_mute">Mettre en sourdine</string>
+    <string name="conv_action_unmute">Réactiver le son</string>
+    <string name="conv_delete_title">Supprimer la discussion</string>
+    <string name="conv_delete_confirmation">Voulez-vous vraiment supprimer la discussion avec %1$s ?</string>
+    <string name="conv_delete_confirm_title">Supprimer la conversation</string>
+    <string name="conv_delete_confirm_message">Supprimer la conversation avec « %1$s » ? Cette action est irréversible.</string>
+    <string name="conv_mention_tip">[Vous êtes mentionné]</string>
+    <string name="conv_operation_failed">L’opération a échoué. Vérifiez votre réseau et réessayez.</string>
+</resources>

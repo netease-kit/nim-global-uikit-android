@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nim_network_error">No network connection, please check your settings</string>
+    <string name="time_format_y_m_d_h_m">MM/dd/yy HH:mm</string>
+    <string name="time_format_m_d_h_m">MMM/dd HH:mm</string>
+    <string name="chat_message_revoked_by_self">You recalled a message</string>
+    <string name="chat_message_revoked_by_other">Message recalled by the other party</string>
+    <string name="chat_message_revoked_group">%1$s recalled a message</string>
+    <string name="chat_message_unsupported">This message is not supported in this version</string>
+    <string name="chat_message_send_failed">Failed to send</string>
+    <string name="chat_message_load_failed">Failed to load messages, tap to retry</string>
+    <string name="chat_message_no_more">No more messages</string>
+    <string name="nim_common_cancel">Cancel</string>
+    <string name="state_loading">Loading</string>
+    <string name="state_error_title">Failed to load</string>
+    <string name="state_error_hint">Please check your network and try again</string>
+    <string name="state_error_retry">Retry</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  FileProvider shareable paths。
+
+  only open cacheDir Attachments subdirectory under（pictures/video/File/Message file cache），
+  Do not open the entire file system——That would put application private data（Login status、database）
+  Also exposed to third-party applications。
+
+  nim/ Yes SDK Attachment cache（/cache/nim/file、audio Wait）Directory；
+  message_files Is the shared directory where the chat and tag list files are downloaded and cached。
+-->
+<paths>
+    <cache-path name="nim_images" path="chat_image/" />
+    <cache-path name="nim_videos" path="chat_video/" />
+    <cache-path name="nim_files" path="chat_file/" />
+    <cache-path name="nim_sdk_files" path="nim/" />
+    <cache-path name="nim_message_files" path="message_files/" />
+</paths>

@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conv_preview_image">[Photo]</string>
+    <string name="conv_preview_location">[Location]</string>
+    <string name="conv_preview_location_named">[Location] %1$s</string>
+    <string name="conv_preview_voice">[Voice]</string>
+    <string name="conv_preview_video">[Video]</string>
+    <string name="conv_preview_file">[File]</string>
+    <string name="conv_preview_file_unnamed">[File]</string>
+    <string name="conv_preview_call_audio">[Voice call]</string>
+    <string name="conv_preview_call_video">[Video call]</string>
+    <string name="conv_preview_call_missed">[Missing]</string>
+    <string name="conv_preview_revoked_self">Message Recalled</string>
+    <string name="conv_preview_revoked_other">Message Recalled</string>
+    <string name="conv_preview_unknown">[Unknown Message]</string>
+    <string name="conv_preview_empty"></string>
+    <string name="conv_preview_notification">[Notification]</string>
+    <string name="conv_preview_tip">[Reminder]</string>
+    <string name="conv_preview_with_sender">%1$s: %2$s</string>
+    <string name="conv_time_yesterday">Yesterday</string>
+    <string name="conv_time_weekday">%1$s</string>
+    <string name="conv_loading">Loading</string>
+    <string name="conv_empty_title">No conversations</string>
+    <string name="conv_empty_hint">Start a new chat</string>
+    <string name="conv_error_title">Failed to load</string>
+    <string name="conv_error_hint">Please check your network and try again</string>
+    <string name="conv_error_retry">Retry</string>
+    <string name="conv_load_more_failed">Failed to load more</string>
+    <string name="conv_action_pin">Pin</string>
+    <string name="conv_action_unpin">Unpin</string>
+    <string name="conv_action_mark_read">Mark as read</string>
+    <string name="conv_action_delete">Delete</string>
+    <string name="conv_action_mute">Mute</string>
+    <string name="conv_action_unmute">Unmute</string>
+    <string name="conv_delete_title">Delete Chat</string>
+    <string name="conv_delete_confirmation">Are you sure you want to delete the chat with %1$s?</string>
+    <string name="conv_delete_confirm_title">Delete chat</string>
+    <string name="conv_delete_confirm_message">Delete the chat with "%1$s"? This cannot be undone.</string>
+    <string name="conv_mention_tip">[You\'re mentioned]</string>
+    <string name="conv_operation_failed">Operation failed. Check your network and try again.</string>
+</resources>

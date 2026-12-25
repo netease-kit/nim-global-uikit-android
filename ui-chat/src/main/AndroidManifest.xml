@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  ~ Copyright (c) 2022 NetEase, Inc. All rights reserved.
+  ~ Use of this source code is governed by a MIT license that can be
+  ~ found in the LICENSE file.
+  -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+      Voice message recording.
+
+      ## Why is it declared in the module instead of demo?
+
+      Permissions belong to "what is needed for this function", and the function is in this module.
+      Written in the module, any host connected to :ui-chat will automatically obtain this statement.
+      There is no need to manually copy it again (if you miss it, it will silently fail to record on the real machine).
+    -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+
+    <!--Video recording: The system recording interface requires a camera; RECORD_AUDIO is used to record video with sound-->
+    <uses-permission android:name="android.permission.CAMERA" />
+    <!--
+      Album read permission (Android 13+ refined permissions).
+
+      ## Why must it be declared?
+      PictureSelector needs to read the media library to open the photo album. Android 13 and up
+      `READ_EXTERNAL_STORAGE` is no longer effective for images/videos, these two must be used.
+
+      ## Why should you apply yourself before calling (instead of letting PictureSelector apply)
+      PictureSelector's default permission denial policy is **Jump to the system settings page**——
+      Users see "click on the album to jump to settings", and the experience is extremely poor (2026-12-10 user feedback).
+      We first open the system permission box ourselves. If it is rejected, we will get a Toast prompt without skipping the settings.
+      Corresponds to `ensureAlbumPermission` in `PickAlbumFromGallery`.
+    -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.READ_MEDIA_VIDEO" />
+    <!--Use this for Android 12 and below (automatically ignored by Android 13+)-->
+    <uses-permission
+        android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+
+    <!--
+      Cameras are optional hardware: devices without cameras (such as some tablets) can still use the app.
+      It’s just that if you click on the “shoot video” entry, it will prompt that it is unavailable.
+    -->
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <!--
+      Save pictures/videos to photo album.
+
+      Starting from Android 10 (29), MediaStore does not require this permission;
+      21~28 If you need to write a public directory, you must declare it and apply dynamically.
+      maxSdkVersion=28 prevents the new system from applying for this obsolete permission.
+    -->
+    <uses-permission
+        android:name="android.permission.WRITE_EXTERNAL_STORAGE"
+        android:maxSdkVersion="28" />
+
+    <!--
+      FileProvider: Handle the attachments in the cache to other applications in the form of content:// for opening.
+
+      ## Why is it declared in the module?
+
+      Same as RECORD_AUDIO - this is part of the ability of "message module to open attachments".
+      Once the host is connected, it will be available automatically. There is no need to manually copy authorities and paths.
+      (Missing configuration will throw FileUriExposedException on API 24+).
+    -->
+    <application>
+        <provider
+            android:name="androidx.core.content.FileProvider"
+            android:authorities="${applicationId}.fileprovider"
+            android:exported="false"
+            android:grantUriPermissions="true">
+            <meta-data
+                android:name="android.support.FILE_PROVIDER_PATHS"
+                android:resource="@xml/nim_file_paths" />
+        </provider>
+    </application>
+</manifest>

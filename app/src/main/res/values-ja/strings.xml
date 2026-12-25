@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CommsEase</string>
+
+    <string name="tab_chat">トーク</string>
+    <string name="tab_contacts">連絡先</string>
+    <string name="tab_settings">設定</string>
+
+    <string name="conv_search_hint">検索</string>
+    <string name="conv_new_chat">新しいトーク</string>
+
+    <string name="contact_add">連絡先を追加</string>
+    <string name="placeholder_contact">連絡先ページは今後のバージョンで実装予定です</string>
+
+    <string name="setting_account">アカウントとセキュリティ</string>
+    <string name="setting_account_sub">電話、メール、パスワード、2段階認証</string>
+    <string name="setting_privacy">プライバシーと安全</string>
+    <string name="setting_privacy_sub">検索の許可、ブロックリスト</string>
+    <string name="setting_notification">通知</string>
+    <string name="setting_notification_sub">メッセージ通知、通知音、バッジ</string>
+    <string name="setting_chat_settings">トーク設定</string>
+    <string name="setting_chat_settings_sub">壁紙、フォント、自動ダウンロード</string>
+    <string name="setting_appearance">外観</string>
+    <string name="setting_appearance_sub">テーマ、ダークモード</string>
+    <string name="setting_language">言語</string>
+    <string name="setting_help">ヘルプとサポート</string>
+    <string name="setting_help_sub">よくある質問、お問い合わせ</string>
+    <string name="setting_about">commsease について</string>
+    <string name="setting_about_sub">NIM SDK バージョン %1$s</string>
+
+    <string name="action_back">戻る</string>
+
+    <!--Note.-->
+    <string name="appearance_theme_group">テーマ</string>
+    <string name="appearance_theme">テーマ</string>
+    <string name="appearance_dark_mode">ダークモード</string>
+    <string name="appearance_hint_prefix">利用可能な</string>
+    <string name="appearance_hint_emphasis">テーマ</string>
+    <string name="appearance_hint_suffix">から1つ選択します。ダークモードもテーマとして含まれます。</string>
+    <!-- Skin display name (shared between appearance page radio selection and settings page echo)-->
+    <string name="skin_default">デフォルト</string>
+    <string name="skin_warm_sand">ウォームサンド</string>
+    <string name="skin_dark">ダーク</string>
+    <!-- visual languagelist -->
+    <string name="language_system">システムに従う</string>
+    <!-- Settings page login status display-->
+    <string name="setting_profile_subtitle">@%1$s · プロフィールを見る</string>
+    <string name="setting_profile_no_nickname">アカウント %1$s · ニックネーム未設定</string>
+    <string name="setting_profile_login_hint">未ログイン</string>
+    <string name="setting_not_logged_in">未ログイン</string>
+    <string name="setting_logging_in">ログイン中…</string>
+    <string name="setting_login_failed">ログイン失敗</string>
+    <string name="setting_login_failed_hint">ネットワークを確認してから再試行してください</string>
+    <string name="conv_menu_add_friend">友だちを追加</string>
+    <string name="conv_menu_advanced_group">新しいグループ</string>
+    <string name="conv_menu_discussion_group">新しいディスカッション</string>
+    <string name="conv_menu_join_team">グループに参加</string>
+    <string name="conv_menu_not_ready">今後のバージョンで提供予定</string>
+    <string name="profile_title">プロフィール</string>
+    <string name="profile_nickname">ニックネーム</string>
+    <string name="profile_account">アカウント</string>
+    <string name="profile_signature">署名</string>
+    <string name="profile_mobile">携帯電話</string>
+    <string name="profile_email">メール</string>
+    <string name="profile_not_set">未設定</string>
+    <string name="profile_not_bound">未連携</string>
+    <string name="profile_readonly_hint">プロフィールはアカウントシステムで管理されているため、ここでは編集できません</string>
+    <string name="profile_edit_max_count">最大%1$d文字</string>
+    <string name="profile_email_invalid">有効なメールアドレスを入力してください</string>
+    <string name="profile_email_hint">メールアドレスを入力</string>
+    <string name="profile_mobile_hint">携帯番号を入力</string>
+    <string name="profile_signature_hint">署名を入力</string>
+    <string name="profile_edit_failed">更新に失敗しました。もう一度お試しください</string>
+    <string name="profile_edit_saved">保存しました</string>
+    <string name="profile_edit_done">完了</string>
+
+    <string name="welcome_logo_text">NIM</string>
+    <string name="welcome_title">Netease IM</string>
+    <string name="welcome_description">安全で安定したメッセージング体験</string>
+    <string name="welcome_account_login">アカウントでログイン</string>
+    <string name="welcome_brand">NetEase Yunxin</string>
+    <string name="login_pending">ログイン中…</string>
+    <string name="login_failed">ログインに失敗しました。アカウントとトークンを確認してください。</string>
+    <string name="account_login_title">アカウントログイン</string>
+    <string name="account_login_description">IMアカウントとトークンでログイン</string>
+    <string name="account_login_account_hint">アカウント</string>
+    <string name="account_login_token_hint">トークン</string>
+    <string name="account_login_button">ログイン</string>
+    <string name="setting_logout">ログアウト</string>
+    <string name="setting_logout_sub">アカウント情報を消去してウェルカム画面に戻る</string>
+    <string name="setting_logout_confirm_title">ログアウトしますか？</string>
+    <string name="setting_logout_confirm_message">このアカウントからログアウトしてウェルカム画面に戻ります。</string>
+    <string name="setting_logout_confirm">ログアウト</string>
+    <string name="team_members_added">メンバーを追加しました</string>
+    <string name="team_members_add_failed">メンバーを追加できませんでした</string>
+</resources>
