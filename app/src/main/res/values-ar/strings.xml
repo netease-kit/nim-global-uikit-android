@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CommsEase</string>
+
+    <string name="tab_chat">المحادثات</string>
+    <string name="tab_contacts">جهات الاتصال</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <string name="conv_search_hint">بحث</string>
+    <string name="conv_new_chat">محادثة جديدة</string>
+
+    <string name="contact_add">إضافة جهة اتصال</string>
+    <string name="placeholder_contact">ستتوفر صفحة جهات الاتصال في إصدار لاحق</string>
+
+    <string name="setting_account">الحساب والأمان</string>
+    <string name="setting_account_sub">الهاتف، البريد، كلمة المرور، التحقق بخطوتين</string>
+    <string name="setting_privacy">الخصوصية والأمان</string>
+    <string name="setting_privacy_sub">من يمكنه العثور عليّ، قائمة الحظر</string>
+    <string name="setting_notification">الإشعارات</string>
+    <string name="setting_notification_sub">تنبيهات الرسائل، الأصوات، الشارة</string>
+    <string name="setting_chat_settings">إعدادات المحادثة</string>
+    <string name="setting_chat_settings_sub">الخلفية، الخط، التنزيل التلقائي</string>
+    <string name="setting_appearance">المظهر</string>
+    <string name="setting_appearance_sub">السمة، الوضع الداكن</string>
+    <string name="setting_language">اللغة</string>
+    <string name="setting_help">المساعدة والدعم</string>
+    <string name="setting_help_sub">الأسئلة الشائعة، اتصل بنا</string>
+    <string name="setting_about">حول commsease</string>
+    <string name="setting_about_sub">إصدار NIM SDK %1$s</string>
+
+    <string name="action_back">رجوع</string>
+
+    <!--Note.-->
+    <string name="appearance_theme_group">السمة</string>
+    <string name="appearance_theme">السمة</string>
+    <string name="appearance_dark_mode">الوضع الداكن</string>
+    <string name="appearance_hint_prefix">اختر إحدى </string>
+    <string name="appearance_hint_emphasis">السمات المتاحة</string>
+    <string name="appearance_hint_suffix">. الوضع الداكن مضمّن كسمة.</string>
+    <!-- Skin display name (shared between appearance page radio selection and settings page echo)-->
+    <string name="skin_default">الافتراضي</string>
+    <string name="skin_warm_sand">رمال دافئة</string>
+    <string name="skin_dark">داكن</string>
+    <!-- visual languagelist -->
+    <string name="language_system">اتبع النظام</string>
+    <!-- Settings page login status display-->
+    <string name="setting_profile_subtitle">@%1$s · عرض ملفك الشخصي</string>
+    <string name="setting_profile_no_nickname">الحساب %1$s · لم يتم تعيين اسم</string>
+    <string name="setting_profile_login_hint">لم يتم تسجيل الدخول</string>
+    <string name="setting_not_logged_in">لم يتم تسجيل الدخول</string>
+    <string name="setting_logging_in">جارٍ تسجيل الدخول…</string>
+    <string name="setting_login_failed">فشل تسجيل الدخول</string>
+    <string name="setting_login_failed_hint">يرجى التحقق من الشبكة والمحاولة مرة أخرى</string>
+    <string name="conv_menu_add_friend">إضافة صديق</string>
+    <string name="conv_menu_advanced_group">مجموعة جديدة</string>
+    <string name="conv_menu_discussion_group">نقاش جديد</string>
+    <string name="conv_menu_join_team">الانضمام إلى مجموعة</string>
+    <string name="conv_menu_not_ready">سيتوفر في إصدار لاحق</string>
+    <string name="profile_title">الملف الشخصي</string>
+    <string name="profile_nickname">الاسم المستعار</string>
+    <string name="profile_account">الحساب</string>
+    <string name="profile_signature">التوقيع</string>
+    <string name="profile_mobile">الجوال</string>
+    <string name="profile_email">البريد الإلكتروني</string>
+    <string name="profile_not_set">غير محدد</string>
+    <string name="profile_not_bound">غير مرتبط</string>
+    <string name="profile_readonly_hint">تتم إدارة الملف الشخصي بواسطة نظام الحساب ولا يمكن تعديله هنا</string>
+    <string name="profile_edit_max_count">الحد الأقصى %1$d حرفًا</string>
+    <string name="profile_email_invalid">يرجى إدخال بريد إلكتروني صالح</string>
+    <string name="profile_email_hint">أدخل البريد الإلكتروني</string>
+    <string name="profile_mobile_hint">أدخل رقم الجوال</string>
+    <string name="profile_signature_hint">أدخل التوقيع</string>
+    <string name="profile_edit_failed">فشل التحديث. حاول مرة أخرى</string>
+    <string name="profile_edit_saved">تم الحفظ</string>
+    <string name="profile_edit_done">تم</string>
+
+    <string name="welcome_logo_text">NIM</string>
+    <string name="welcome_title">Netease IM</string>
+    <string name="welcome_description">تجربة مراسلة آمنة وموثوقة</string>
+    <string name="welcome_account_login">تسجيل الدخول بالحساب</string>
+    <string name="welcome_brand">NetEase Yunxin</string>
+    <string name="login_pending">جارٍ تسجيل الدخول…</string>
+    <string name="login_failed">فشل تسجيل الدخول. تحقق من الحساب والرمز.</string>
+    <string name="account_login_title">تسجيل الدخول بالحساب</string>
+    <string name="account_login_description">سجّل الدخول باستخدام حساب IM والرمز</string>
+    <string name="account_login_account_hint">الحساب</string>
+    <string name="account_login_token_hint">الرمز</string>
+    <string name="account_login_button">تسجيل الدخول</string>
+    <string name="setting_logout">تسجيل الخروج</string>
+    <string name="setting_logout_sub">مسح الحساب الحالي والعودة إلى صفحة الترحيب</string>
+    <string name="setting_logout_confirm_title">تسجيل الخروج؟</string>
+    <string name="setting_logout_confirm_message">سيتم تسجيل خروجك من هذا الحساب والعودة إلى صفحة الترحيب.</string>
+    <string name="setting_logout_confirm">تسجيل الخروج</string>
+    <string name="team_members_added">تمت إضافة الأعضاء</string>
+    <string name="team_members_add_failed">تعذرت إضافة الأعضاء</string>
+</resources>

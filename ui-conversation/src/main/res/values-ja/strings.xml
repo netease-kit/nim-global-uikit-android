@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="conv_preview_image">[画像]</string>
+    <string name="conv_preview_location">[位置情報]</string>
+    <string name="conv_preview_location_named">[位置情報] %1$s</string>
+    <string name="conv_preview_voice">[音声]</string>
+    <string name="conv_preview_video">[動画]</string>
+    <string name="conv_preview_file">[ファイル]</string>
+    <string name="conv_preview_file_unnamed">[ファイル]</string>
+    <string name="conv_preview_call_audio">[音声通話]</string>
+    <string name="conv_preview_call_video">[ビデオ通話]</string>
+    <string name="conv_preview_call_missed">[不在]</string>
+    <string name="conv_preview_revoked_self">メッセージを取り消しました</string>
+    <string name="conv_preview_revoked_other">メッセージを取り消しました</string>
+    <string name="conv_preview_unknown">[不明なメッセージ]</string>
+    <string name="conv_preview_empty"></string>
+    <string name="conv_preview_notification">[通知]</string>
+    <string name="conv_preview_tip">[リマインダー]</string>
+    <string name="conv_preview_with_sender">%1$s: %2$s</string>
+    <string name="conv_time_yesterday">昨日</string>
+    <string name="conv_time_weekday">%1$s</string>
+    <string name="conv_loading">読み込み中</string>
+    <string name="conv_empty_title">会話がありません</string>
+    <string name="conv_empty_hint">新しい会話を始めましょう</string>
+    <string name="conv_error_title">読み込みに失敗しました</string>
+    <string name="conv_error_hint">ネットワークを確認してから再試行してください</string>
+    <string name="conv_error_retry">再試行</string>
+    <string name="conv_load_more_failed">追加読み込みに失敗</string>
+    <string name="conv_action_pin">ピン留め</string>
+    <string name="conv_action_unpin">ピン留めを解除</string>
+    <string name="conv_action_mark_read">既読にする</string>
+    <string name="conv_action_delete">削除</string>
+    <string name="conv_action_mute">ミュート</string>
+    <string name="conv_action_unmute">ミュート解除</string>
+    <string name="conv_delete_title">チャットを削除</string>
+    <string name="conv_delete_confirmation">%1$sとのチャットを削除しますか？</string>
+    <string name="conv_delete_confirm_title">チャットを削除</string>
+    <string name="conv_delete_confirm_message">「%1$s」とのチャットを削除しますか？削除すると元に戻せません。</string>
+    <string name="conv_mention_tip">[メンションされました]</string>
+    <string name="conv_operation_failed">操作に失敗しました。ネットワークを確認して再試行してください。</string>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nim_network_error">Pas de réseau, vérifiez vos paramètres</string>
+    <string name="time_format_y_m_d_h_m">dd/MM/yy HH:mm</string>
+    <string name="time_format_m_d_h_m">d MMM HH:mm</string>
+    <string name="chat_message_revoked_by_self">Vous avez retiré un message</string>
+    <string name="chat_message_revoked_by_other">Message retiré par le destinataire</string>
+    <string name="chat_message_revoked_group">%1$s a retiré un message</string>
+    <string name="chat_message_unsupported">Ce message n\'est pas pris en charge dans cette version</string>
+    <string name="chat_message_send_failed">Échec de l\'envoi</string>
+    <string name="chat_message_load_failed">Échec du chargement, appuyez pour réessayer</string>
+    <string name="chat_message_no_more">Plus de messages</string>
+    <string name="nim_common_cancel">Annuler</string>
+    <string name="state_loading">Chargement</string>
+    <string name="state_error_title">Échec du chargement</string>
+    <string name="state_error_hint">Vérifiez votre réseau et réessayez</string>
+    <string name="state_error_retry">Réessayer</string>
+</resources>

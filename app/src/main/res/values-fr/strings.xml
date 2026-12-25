@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CommsEase</string>
+
+    <string name="tab_chat">Discussion</string>
+    <string name="tab_contacts">Contacts</string>
+    <string name="tab_settings">Réglages</string>
+
+    <string name="conv_search_hint">Rechercher</string>
+    <string name="conv_new_chat">Nouvelle discussion</string>
+
+    <string name="contact_add">Ajouter un contact</string>
+    <string name="placeholder_contact">Page Contacts à venir dans une prochaine version</string>
+
+    <string name="setting_account">Compte et sécurité</string>
+    <string name="setting_account_sub">Téléphone, e-mail, mot de passe, 2FA</string>
+    <string name="setting_privacy">Confidentialité et sécurité</string>
+    <string name="setting_privacy_sub">Qui peut me trouver, liste de blocage</string>
+    <string name="setting_notification">Notifications</string>
+    <string name="setting_notification_sub">Alertes, sons, badge</string>
+    <string name="setting_chat_settings">Réglages de discussion</string>
+    <string name="setting_chat_settings_sub">Fond d\'écran, police, téléchargement auto</string>
+    <string name="setting_appearance">Apparence</string>
+    <string name="setting_appearance_sub">Thème, mode sombre</string>
+    <string name="setting_language">Langue</string>
+    <string name="setting_help">Aide et support</string>
+    <string name="setting_help_sub">FAQ, nous contacter</string>
+    <string name="setting_about">À propos de commsease</string>
+    <string name="setting_about_sub">Version du SDK NIM %1$s</string>
+
+    <string name="action_back">Retour</string>
+
+    <!--Note.-->
+    <string name="appearance_theme_group">Thème</string>
+    <string name="appearance_theme">Thème</string>
+    <string name="appearance_dark_mode">Mode sombre</string>
+    <string name="appearance_hint_prefix">Choisissez l\'un des </string>
+    <string name="appearance_hint_emphasis">thèmes disponibles</string>
+    <string name="appearance_hint_suffix">. Le mode sombre est inclus comme thème.</string>
+    <!-- Skin display name (shared between appearance page radio selection and settings page echo)-->
+    <string name="skin_default">Par défaut</string>
+    <string name="skin_warm_sand">Sable chaud</string>
+    <string name="skin_dark">Sombre</string>
+    <!-- visual languagelist -->
+    <string name="language_system">Suivre le système</string>
+    <!-- Settings page login status display-->
+    <string name="setting_profile_subtitle">@%1$s · Voir votre profil</string>
+    <string name="setting_profile_no_nickname">Compte %1$s · Aucun pseudo</string>
+    <string name="setting_profile_login_hint">Non connecté</string>
+    <string name="setting_not_logged_in">Non connecté</string>
+    <string name="setting_logging_in">Connexion…</string>
+    <string name="setting_login_failed">Échec de connexion</string>
+    <string name="setting_login_failed_hint">Vérifiez votre réseau et réessayez</string>
+    <string name="conv_menu_add_friend">Ajouter un ami</string>
+    <string name="conv_menu_advanced_group">Nouveau groupe</string>
+    <string name="conv_menu_discussion_group">Nouvelle discussion</string>
+    <string name="conv_menu_join_team">Rejoindre un groupe</string>
+    <string name="conv_menu_not_ready">Bientôt disponible</string>
+    <string name="profile_title">Profil</string>
+    <string name="profile_nickname">Pseudo</string>
+    <string name="profile_account">Compte</string>
+    <string name="profile_signature">Signature</string>
+    <string name="profile_mobile">Mobile</string>
+    <string name="profile_email">E-mail</string>
+    <string name="profile_not_set">Non défini</string>
+    <string name="profile_not_bound">Non lié</string>
+    <string name="profile_readonly_hint">Le profil est géré par le système de compte et ne peut pas être modifié ici</string>
+    <string name="profile_edit_max_count">%1$d caractères max</string>
+    <string name="profile_email_invalid">Veuillez saisir une adresse e-mail valide</string>
+    <string name="profile_email_hint">Saisir l\'adresse e-mail</string>
+    <string name="profile_mobile_hint">Saisir le numéro mobile</string>
+    <string name="profile_signature_hint">Saisir la signature</string>
+    <string name="profile_edit_failed">Échec de la mise à jour. Veuillez réessayer</string>
+    <string name="profile_edit_saved">Enregistré</string>
+    <string name="profile_edit_done">Terminé</string>
+
+    <string name="welcome_logo_text">NIM</string>
+    <string name="welcome_title">Netease IM</string>
+    <string name="welcome_description">Une messagerie sécurisée et fiable</string>
+    <string name="welcome_account_login">Connexion par compte</string>
+    <string name="welcome_brand">NetEase Yunxin</string>
+    <string name="login_pending">Connexion…</string>
+    <string name="login_failed">Échec de connexion. Vérifiez le compte et le token.</string>
+    <string name="account_login_title">Connexion par compte</string>
+    <string name="account_login_description">Connectez-vous avec un compte IM et un token</string>
+    <string name="account_login_account_hint">Compte</string>
+    <string name="account_login_token_hint">Token</string>
+    <string name="account_login_button">Se connecter</string>
+    <string name="setting_logout">Se déconnecter</string>
+    <string name="setting_logout_sub">Effacer ce compte et revenir à l’accueil</string>
+    <string name="setting_logout_confirm_title">Se déconnecter ?</string>
+    <string name="setting_logout_confirm_message">Vous serez déconnecté de ce compte et retournerez à l’accueil.</string>
+    <string name="setting_logout_confirm">Se déconnecter</string>
+    <string name="team_members_added">Membres ajoutés</string>
+    <string name="team_members_add_failed">Impossible d’ajouter des membres</string>
+</resources>

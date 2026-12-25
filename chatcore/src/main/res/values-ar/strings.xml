@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="nim_network_error">لا يوجد اتصال بالشبكة، يرجى التحقق من الإعدادات</string>
+    <string name="time_format_y_m_d_h_m">dd/MM/yy HH:mm</string>
+    <string name="time_format_m_d_h_m">d MMM HH:mm</string>
+    <string name="chat_message_revoked_by_self">لقد سحبت رسالة</string>
+    <string name="chat_message_revoked_by_other">تم سحب الرسالة من الطرف الآخر</string>
+    <string name="chat_message_revoked_group">قام %1$s بسحب رسالة</string>
+    <string name="chat_message_unsupported">هذه الرسالة غير مدعومة في هذا الإصدار</string>
+    <string name="chat_message_send_failed">فشل الإرسال</string>
+    <string name="chat_message_load_failed">فشل تحميل الرسائل، اضغط لإعادة المحاولة</string>
+    <string name="chat_message_no_more">لا توجد رسائل أخرى</string>
+    <string name="nim_common_cancel">إلغاء</string>
+    <string name="state_loading">جارٍ التحميل</string>
+    <string name="state_error_title">فشل التحميل</string>
+    <string name="state_error_hint">يرجى التحقق من الشبكة والمحاولة مرة أخرى</string>
+    <string name="state_error_retry">إعادة المحاولة</string>
+</resources>

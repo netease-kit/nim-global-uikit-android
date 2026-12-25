@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--
+      Activity 继承 AppCompatActivity（运行时语言切换依赖 AppCompat 的配置委托），
+      因此主题必须继承 AppCompat 主题，不能用 android:Theme.Material.*。
+
+      NoActionBar：界面全部由 Compose 绘制，不需要系统 ActionBar。
+      DayNight：让 AppCompat 正确处理明暗相关属性；实际配色由 NIMTheme 全权控制。
+    -->
+    <style name="Theme.ImKitOsDemo" parent="Theme.AppCompat.DayNight.NoActionBar">
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>
